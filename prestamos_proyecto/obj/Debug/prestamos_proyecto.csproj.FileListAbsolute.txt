@@ -1,0 +1,206 @@
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamos_proyecto\prestamos_proyecto\bin\Debug\prestamos_proyecto.exe
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamos_proyecto\prestamos_proyecto\bin\Debug\prestamos_proyecto.pdb
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.csprojResolveAssemblyReference.cache
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.exe
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.pdb
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.csproj.GenerateResource.Cache
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Opciones_usuario.resources
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Gestion_cliente.resources
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Consulta_clientes.resources
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Gestion_prestamo.resources
+C:\Users\luis_\Desktop\programs\prestamos_proyecto\prestamos_proyecto\bin\Debug\prestamos_proyecto.exe
+C:\Users\luis_\Desktop\programs\prestamos_proyecto\prestamos_proyecto\bin\Debug\prestamos_proyecto.pdb
+C:\Users\luis_\Desktop\programs\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.csprojResolveAssemblyReference.cache
+C:\Users\luis_\Desktop\programs\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Consulta_clientes.resources
+C:\Users\luis_\Desktop\programs\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Gestion_cliente.resources
+C:\Users\luis_\Desktop\programs\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Gestion_prestamo.resources
+C:\Users\luis_\Desktop\programs\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.MainForm.resources
+C:\Users\luis_\Desktop\programs\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Opciones_usuario.resources
+C:\Users\luis_\Desktop\programs\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.csproj.GenerateResource.Cache
+C:\Users\luis_\Desktop\programs\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.exe
+C:\Users\luis_\Desktop\programs\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.pdb
+C:\Users\raulq\Downloads\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.csprojResolveAssemblyReference.cache
+C:\Users\raulq\Downloads\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Consulta_clientes.resources
+C:\Users\raulq\Downloads\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Gestion_cliente.resources
+C:\Users\raulq\Downloads\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Gestion_prestamo.resources
+C:\Users\raulq\Downloads\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Opciones_usuario.resources
+C:\Users\raulq\Downloads\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.csproj.GenerateResource.Cache
+C:\Users\raulq\Downloads\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.exe
+C:\Users\raulq\Downloads\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.pdb
+C:\Users\raulq\Downloads\prestamos_proyecto\prestamos_proyecto\bin\Debug\prestamos_proyecto.exe
+C:\Users\raulq\Downloads\prestamos_proyecto\prestamos_proyecto\bin\Debug\prestamos_proyecto.pdb
+C:\Users\raulq\Downloads\prestamos_proyecto_ray\prestamos_proyecto\bin\Debug\prestamos_proyecto.exe
+C:\Users\raulq\Downloads\prestamos_proyecto_ray\prestamos_proyecto\bin\Debug\prestamos_proyecto.pdb
+C:\Users\raulq\Downloads\prestamos_proyecto_ray\prestamos_proyecto\obj\Debug\prestamos_proyecto.csprojResolveAssemblyReference.cache
+C:\Users\raulq\Downloads\prestamos_proyecto_ray\prestamos_proyecto\obj\Debug\prestamos_proyecto.Consulta_clientes.resources
+C:\Users\raulq\Downloads\prestamos_proyecto_ray\prestamos_proyecto\obj\Debug\prestamos_proyecto.Consulta_prestamo.resources
+C:\Users\raulq\Downloads\prestamos_proyecto_ray\prestamos_proyecto\obj\Debug\prestamos_proyecto.Gestion_cliente.resources
+C:\Users\raulq\Downloads\prestamos_proyecto_ray\prestamos_proyecto\obj\Debug\prestamos_proyecto.Gestion_prestamo.resources
+C:\Users\raulq\Downloads\prestamos_proyecto_ray\prestamos_proyecto\obj\Debug\prestamos_proyecto.MainForm.resources
+C:\Users\raulq\Downloads\prestamos_proyecto_ray\prestamos_proyecto\obj\Debug\prestamos_proyecto.Opciones_usuario.resources
+C:\Users\raulq\Downloads\prestamos_proyecto_ray\prestamos_proyecto\obj\Debug\prestamos_proyecto.Registro_Pago.resources
+C:\Users\raulq\Downloads\prestamos_proyecto_ray\prestamos_proyecto\obj\Debug\prestamos_proyecto.csproj.GenerateResource.Cache
+C:\Users\raulq\Downloads\prestamos_proyecto_ray\prestamos_proyecto\obj\Debug\prestamos_proyecto.exe
+C:\Users\raulq\Downloads\prestamos_proyecto_ray\prestamos_proyecto\obj\Debug\prestamos_proyecto.pdb
+C:\Users\luis_\Desktop\secretito\prestamos_proyecto_ray\prestamos_proyecto\bin\Debug\prestamos_proyecto.exe
+C:\Users\luis_\Desktop\secretito\prestamos_proyecto_ray\prestamos_proyecto\bin\Debug\prestamos_proyecto.pdb
+C:\Users\luis_\Desktop\secretito\prestamos_proyecto_ray\prestamos_proyecto\obj\Debug\prestamos_proyecto.csprojResolveAssemblyReference.cache
+C:\Users\luis_\Desktop\secretito\prestamos_proyecto_ray\prestamos_proyecto\obj\Debug\prestamos_proyecto.Consulta_clientes.resources
+C:\Users\luis_\Desktop\secretito\prestamos_proyecto_ray\prestamos_proyecto\obj\Debug\prestamos_proyecto.Consulta_prestamo.resources
+C:\Users\luis_\Desktop\secretito\prestamos_proyecto_ray\prestamos_proyecto\obj\Debug\prestamos_proyecto.Gestion_cliente.resources
+C:\Users\luis_\Desktop\secretito\prestamos_proyecto_ray\prestamos_proyecto\obj\Debug\prestamos_proyecto.Gestion_prestamo.resources
+C:\Users\luis_\Desktop\secretito\prestamos_proyecto_ray\prestamos_proyecto\obj\Debug\prestamos_proyecto.MainForm.resources
+C:\Users\luis_\Desktop\secretito\prestamos_proyecto_ray\prestamos_proyecto\obj\Debug\prestamos_proyecto.Opciones_usuario.resources
+C:\Users\luis_\Desktop\secretito\prestamos_proyecto_ray\prestamos_proyecto\obj\Debug\prestamos_proyecto.Registro_Pago.resources
+C:\Users\luis_\Desktop\secretito\prestamos_proyecto_ray\prestamos_proyecto\obj\Debug\prestamos_proyecto.csproj.GenerateResource.Cache
+C:\Users\luis_\Desktop\secretito\prestamos_proyecto_ray\prestamos_proyecto\obj\Debug\prestamos_proyecto.exe
+C:\Users\luis_\Desktop\secretito\prestamos_proyecto_ray\prestamos_proyecto\obj\Debug\prestamos_proyecto.pdb
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamos_proyecto_ray69\prestamos_proyecto\bin\Debug\prestamos_proyecto.exe
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamos_proyecto_ray69\prestamos_proyecto\bin\Debug\prestamos_proyecto.pdb
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamos_proyecto_ray69\prestamos_proyecto\obj\Debug\prestamos_proyecto.csprojResolveAssemblyReference.cache
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamos_proyecto_ray69\prestamos_proyecto\obj\Debug\prestamos_proyecto.Consulta_clientes.resources
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamos_proyecto_ray69\prestamos_proyecto\obj\Debug\prestamos_proyecto.Consulta_prestamo.resources
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamos_proyecto_ray69\prestamos_proyecto\obj\Debug\prestamos_proyecto.Gestion_cliente.resources
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamos_proyecto_ray69\prestamos_proyecto\obj\Debug\prestamos_proyecto.Gestion_prestamo.resources
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamos_proyecto_ray69\prestamos_proyecto\obj\Debug\prestamos_proyecto.MainForm.resources
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamos_proyecto_ray69\prestamos_proyecto\obj\Debug\prestamos_proyecto.Opciones_usuario.resources
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamos_proyecto_ray69\prestamos_proyecto\obj\Debug\prestamos_proyecto.Registro_Pago.resources
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamos_proyecto_ray69\prestamos_proyecto\obj\Debug\prestamos_proyecto.csproj.GenerateResource.Cache
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamos_proyecto_ray69\prestamos_proyecto\obj\Debug\prestamos_proyecto.exe
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamos_proyecto_ray69\prestamos_proyecto\obj\Debug\prestamos_proyecto.pdb
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamos_proyecto_ray690\prestamos_proyecto\bin\Debug\prestamos_proyecto.exe
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamos_proyecto_ray690\prestamos_proyecto\bin\Debug\prestamos_proyecto.pdb
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamos_proyecto_ray690\prestamos_proyecto\obj\Debug\prestamos_proyecto.csprojResolveAssemblyReference.cache
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamos_proyecto_ray690\prestamos_proyecto\obj\Debug\prestamos_proyecto.Consulta_clientes.resources
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamos_proyecto_ray690\prestamos_proyecto\obj\Debug\prestamos_proyecto.Consulta_prestamo.resources
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamos_proyecto_ray690\prestamos_proyecto\obj\Debug\prestamos_proyecto.Gestion_cliente.resources
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamos_proyecto_ray690\prestamos_proyecto\obj\Debug\prestamos_proyecto.Gestion_prestamo.resources
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamos_proyecto_ray690\prestamos_proyecto\obj\Debug\prestamos_proyecto.Iniciar_Sesion.resources
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamos_proyecto_ray690\prestamos_proyecto\obj\Debug\prestamos_proyecto.Opciones_usuario.resources
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamos_proyecto_ray690\prestamos_proyecto\obj\Debug\prestamos_proyecto.Registro_Pago.resources
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamos_proyecto_ray690\prestamos_proyecto\obj\Debug\prestamos_proyecto.csproj.GenerateResource.Cache
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamos_proyecto_ray690\prestamos_proyecto\obj\Debug\prestamos_proyecto.exe
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamos_proyecto_ray690\prestamos_proyecto\obj\Debug\prestamos_proyecto.pdb
+C:\Users\luis_\Desktop\secretito\prestamosproyecto5\prestamos_proyecto\bin\Debug\prestamos_proyecto.exe
+C:\Users\luis_\Desktop\secretito\prestamosproyecto5\prestamos_proyecto\bin\Debug\prestamos_proyecto.pdb
+C:\Users\luis_\Desktop\secretito\prestamosproyecto5\prestamos_proyecto\obj\Debug\prestamos_proyecto.csprojResolveAssemblyReference.cache
+C:\Users\luis_\Desktop\secretito\prestamosproyecto5\prestamos_proyecto\obj\Debug\prestamos_proyecto.Consulta_clientes.resources
+C:\Users\luis_\Desktop\secretito\prestamosproyecto5\prestamos_proyecto\obj\Debug\prestamos_proyecto.Consulta_prestamo.resources
+C:\Users\luis_\Desktop\secretito\prestamosproyecto5\prestamos_proyecto\obj\Debug\prestamos_proyecto.Gestion_cliente.resources
+C:\Users\luis_\Desktop\secretito\prestamosproyecto5\prestamos_proyecto\obj\Debug\prestamos_proyecto.Gestion_prestamo.resources
+C:\Users\luis_\Desktop\secretito\prestamosproyecto5\prestamos_proyecto\obj\Debug\prestamos_proyecto.Iniciar_Sesion.resources
+C:\Users\luis_\Desktop\secretito\prestamosproyecto5\prestamos_proyecto\obj\Debug\prestamos_proyecto.Opciones_usuario.resources
+C:\Users\luis_\Desktop\secretito\prestamosproyecto5\prestamos_proyecto\obj\Debug\prestamos_proyecto.Registro_Pago.resources
+C:\Users\luis_\Desktop\secretito\prestamosproyecto5\prestamos_proyecto\obj\Debug\prestamos_proyecto.csproj.GenerateResource.Cache
+C:\Users\luis_\Desktop\secretito\prestamosproyecto5\prestamos_proyecto\obj\Debug\prestamos_proyecto.exe
+C:\Users\luis_\Desktop\secretito\prestamosproyecto5\prestamos_proyecto\obj\Debug\prestamos_proyecto.pdb
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamosproyecto5\prestamos_proyecto\bin\Debug\prestamos_proyecto.exe
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamosproyecto5\prestamos_proyecto\bin\Debug\prestamos_proyecto.pdb
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamosproyecto5\prestamos_proyecto\obj\Debug\prestamos_proyecto.csprojResolveAssemblyReference.cache
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamosproyecto5\prestamos_proyecto\obj\Debug\prestamos_proyecto.Consulta_clientes.resources
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamosproyecto5\prestamos_proyecto\obj\Debug\prestamos_proyecto.Consulta_prestamo.resources
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamosproyecto5\prestamos_proyecto\obj\Debug\prestamos_proyecto.Gestion_cliente.resources
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamosproyecto5\prestamos_proyecto\obj\Debug\prestamos_proyecto.Gestion_prestamo.resources
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamosproyecto5\prestamos_proyecto\obj\Debug\prestamos_proyecto.Iniciar_Sesion.resources
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamosproyecto5\prestamos_proyecto\obj\Debug\prestamos_proyecto.Opciones_usuario.resources
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamosproyecto5\prestamos_proyecto\obj\Debug\prestamos_proyecto.Registro_Pago.resources
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamosproyecto5\prestamos_proyecto\obj\Debug\prestamos_proyecto.csproj.GenerateResource.Cache
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamosproyecto5\prestamos_proyecto\obj\Debug\prestamos_proyecto.exe
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamosproyecto5\prestamos_proyecto\obj\Debug\prestamos_proyecto.pdb
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamosproyecto\prestamos_proyecto\bin\Debug\prestamos_proyecto.exe
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamosproyecto\prestamos_proyecto\bin\Debug\prestamos_proyecto.pdb
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamosproyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.csprojResolveAssemblyReference.cache
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamosproyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Consulta_clientes.resources
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamosproyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Gestion_cliente.resources
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamosproyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Gestion_prestamo.resources
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamosproyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Iniciar_Sesion.resources
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamosproyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Opciones_usuario.resources
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamosproyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Registro_Pago.resources
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamosproyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.csproj.GenerateResource.Cache
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamosproyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.exe
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamosproyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.pdb
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamosproyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Consulta_prestamos_Y_Pagos.resources
+C:\Users\luis_\Desktop\prestamos_proyecto\prestamos_proyecto\bin\Debug\prestamos_proyecto.exe
+C:\Users\luis_\Desktop\prestamos_proyecto\prestamos_proyecto\bin\Debug\prestamos_proyecto.pdb
+C:\Users\luis_\Desktop\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.csprojResolveAssemblyReference.cache
+C:\Users\luis_\Desktop\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Consulta_clientes.resources
+C:\Users\luis_\Desktop\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Consulta_prestamos_Y_Pagos.resources
+C:\Users\luis_\Desktop\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Gestion_cliente.resources
+C:\Users\luis_\Desktop\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Gestion_prestamo.resources
+C:\Users\luis_\Desktop\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Iniciar_Sesion.resources
+C:\Users\luis_\Desktop\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Opciones_usuario.resources
+C:\Users\luis_\Desktop\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Registro_Pago.resources
+C:\Users\luis_\Desktop\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.csproj.GenerateResource.Cache
+C:\Users\luis_\Desktop\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.exe
+C:\Users\luis_\Desktop\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.pdb
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Consulta_prestamos_Y_Pagos.resources
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Iniciar_Sesion.resources
+C:\Users\raulq\Documents\SharpDevelop Projects\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Registro_Pago.resources
+C:\Users\luis_\Desktop\listerine\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.csprojResolveAssemblyReference.cache
+C:\Users\luis_\Desktop\listerine\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Consulta_clientes.resources
+C:\Users\luis_\Desktop\listerine\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Consulta_prestamos_Y_Pagos.resources
+C:\Users\luis_\Desktop\listerine\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Gestion_cliente.resources
+C:\Users\luis_\Desktop\listerine\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Gestion_prestamo.resources
+C:\Users\luis_\Desktop\listerine\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Iniciar_Sesion.resources
+C:\Users\luis_\Desktop\listerine\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Opciones_usuario.resources
+C:\Users\luis_\Desktop\listerine\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Registro_Pago.resources
+C:\Users\luis_\Desktop\listerine\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.csproj.GenerateResource.Cache
+C:\Users\luis_\Desktop\listerine\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.exe
+C:\Users\luis_\Desktop\listerine\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.pdb
+C:\Users\luis_\Desktop\listerine\prestamos_proyecto\prestamos_proyecto\bin\Debug\prestamos_proyecto.exe
+C:\Users\luis_\Desktop\listerine\prestamos_proyecto\prestamos_proyecto\bin\Debug\prestamos_proyecto.pdb
+C:\Users\luis_\Downloads\prestamos_proyecto\prestamos_proyecto\bin\Debug\prestamos_proyecto.exe
+C:\Users\luis_\Downloads\prestamos_proyecto\prestamos_proyecto\bin\Debug\prestamos_proyecto.pdb
+C:\Users\luis_\Downloads\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.csprojResolveAssemblyReference.cache
+C:\Users\luis_\Downloads\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Consulta_clientes.resources
+C:\Users\luis_\Downloads\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Consulta_prestamos_Y_Pagos.resources
+C:\Users\luis_\Downloads\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Gestion_cliente.resources
+C:\Users\luis_\Downloads\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Gestion_prestamo.resources
+C:\Users\luis_\Downloads\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Iniciar_Sesion.resources
+C:\Users\luis_\Downloads\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Opciones_usuario.resources
+C:\Users\luis_\Downloads\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Registro_Pago.resources
+C:\Users\luis_\Downloads\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.csproj.GenerateResource.Cache
+C:\Users\luis_\Downloads\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.exe
+C:\Users\luis_\Downloads\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.pdb
+C:\Users\raulq\Downloads\sexo2_0\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.csprojResolveAssemblyReference.cache
+C:\Users\raulq\Downloads\sexo2_0\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Consulta_clientes.resources
+C:\Users\raulq\Downloads\sexo2_0\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Consulta_prestamos_Y_Pagos.resources
+C:\Users\raulq\Downloads\sexo2_0\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Gestion_cliente.resources
+C:\Users\raulq\Downloads\sexo2_0\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Gestion_prestamo.resources
+C:\Users\raulq\Downloads\sexo2_0\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Iniciar_Sesion.resources
+C:\Users\raulq\Downloads\sexo2_0\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Opciones_usuario.resources
+C:\Users\raulq\Downloads\sexo2_0\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Registro_Pago.resources
+C:\Users\raulq\Downloads\sexo2_0\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.csproj.GenerateResource.Cache
+C:\Users\raulq\Downloads\sexo2_0\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.exe
+C:\Users\raulq\Downloads\sexo2_0\prestamos_proyecto\prestamos_proyecto\bin\Debug\prestamos_proyecto.exe
+C:\Users\raulq\Downloads\sexo2_0\prestamos_proyecto\prestamos_proyecto\bin\Debug\prestamos_proyecto.pdb
+C:\Users\raulq\Downloads\sexo2_0\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.pdb
+C:\Users\luis_\Desktop\listerine\rar para el mas lindo\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.csprojResolveAssemblyReference.cache
+C:\Users\luis_\Desktop\listerine\rar para el mas lindo\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Consulta_clientes.resources
+C:\Users\luis_\Desktop\listerine\rar para el mas lindo\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Consulta_prestamos_Y_Pagos.resources
+C:\Users\luis_\Desktop\listerine\rar para el mas lindo\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Gestion_cliente.resources
+C:\Users\luis_\Desktop\listerine\rar para el mas lindo\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Gestion_prestamo.resources
+C:\Users\luis_\Desktop\listerine\rar para el mas lindo\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Iniciar_Sesion.resources
+C:\Users\luis_\Desktop\listerine\rar para el mas lindo\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Opciones_usuario.resources
+C:\Users\luis_\Desktop\listerine\rar para el mas lindo\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Registro_Pago.resources
+C:\Users\luis_\Desktop\listerine\rar para el mas lindo\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.csproj.GenerateResource.Cache
+C:\Users\luis_\Desktop\listerine\rar para el mas lindo\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.exe
+C:\Users\luis_\Desktop\listerine\rar para el mas lindo\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.pdb
+C:\Users\luis_\Desktop\listerine\rar para el mas lindo\prestamos_proyecto\prestamos_proyecto\bin\Debug\prestamos_proyecto.exe
+C:\Users\luis_\Desktop\listerine\rar para el mas lindo\prestamos_proyecto\prestamos_proyecto\bin\Debug\prestamos_proyecto.pdb
+C:\Users\raulq\Downloads\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Consulta_prestamos_Y_Pagos.resources
+C:\Users\raulq\Downloads\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Iniciar_Sesion.resources
+C:\Users\raulq\Downloads\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Registro_Pago.resources
+C:\Users\luis_\Documents\prestamos_proyecto\prestamos_proyecto\bin\Debug\prestamos_proyecto.exe
+C:\Users\luis_\Documents\prestamos_proyecto\prestamos_proyecto\bin\Debug\prestamos_proyecto.pdb
+C:\Users\luis_\Documents\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.csprojResolveAssemblyReference.cache
+C:\Users\luis_\Documents\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Consulta_clientes.resources
+C:\Users\luis_\Documents\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Consulta_prestamos_Y_Pagos.resources
+C:\Users\luis_\Documents\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Gestion_cliente.resources
+C:\Users\luis_\Documents\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Gestion_prestamo.resources
+C:\Users\luis_\Documents\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Iniciar_Sesion.resources
+C:\Users\luis_\Documents\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Opciones_usuario.resources
+C:\Users\luis_\Documents\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.Registro_Pago.resources
+C:\Users\luis_\Documents\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.csproj.GenerateResource.Cache
+C:\Users\luis_\Documents\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.exe
+C:\Users\luis_\Documents\prestamos_proyecto\prestamos_proyecto\obj\Debug\prestamos_proyecto.pdb
